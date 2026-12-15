@@ -53,11 +53,11 @@ Lumen is a small desktop launcher that keeps your Minecraft instances, mods and 
 - You sign in with **your own Microsoft account** using Microsoft's official **device code flow**: you type a code on Microsoft's website, so Lumen never sees your password.
 - Lumen uses the Xbox and Minecraft services only to **check that you own the game**, load your profile and start it.
 - Tokens are stored **only on your computer**.
-- Playing the full game **requires owning Minecraft: Java Edition**. Without signing in, only the official demo mode is available. There is no offline or cracked mode.
+- Playing the full game **requires owning Minecraft: Java Edition**. Without signing in you can only open the official demo mode, or open an instance through the official Minecraft Launcher using your own account there. There is no offline or cracked mode.
 
 ## 🚧 Status
 
-Lumen is in active development and has no public download yet. Microsoft sign-in is waiting for Mojang's approval of the app.
+Lumen is in active development and has no public download yet. Its Microsoft app ID has been approved by Mojang, so signing in with a Minecraft account works.
 
 ---
 
