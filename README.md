@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/logo.svg" width="110" alt="Ory Launcher logo">
+<img src="img/logo.png" width="110" alt="Ory Launcher logo">
 
 # Ory Launcher
 
